@@ -4,8 +4,13 @@
   "version": "v2.6.0",
   "commit_sha": "1128abd73431089ab9d871c893b4e72a729354e1",
   "url": "https://github.com/flox/install-flox-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/flox/install-flox-action/v2.6.0/sha256-8e8d5be392f35e5ebea88e8264e301d62f77a9d08d4d69dccb839e3a75d9e155.tar.gz",
+    "sha256": "8e8d5be392f35e5ebea88e8264e301d62f77a9d08d4d69dccb839e3a75d9e155",
+    "size_bytes": 885873
+  }
 }
